@@ -1,0 +1,12 @@
+{
+  "name": "balloon-loan-comparison",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare balloon loan offers side by side: monthly payment, balloon due and interest paid. Free browser tool, plus payment and balloon factors (CSV, JSON)",
+  "main": "lib/loan-comparison.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
